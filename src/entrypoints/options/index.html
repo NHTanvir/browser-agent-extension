@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Browser agent settings</title>
+<style>
+body{font:15px system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;color:#1d2024;background:#fff}
+@media (prefers-color-scheme:dark){body{color:#e6e8ec;background:#1c1f25}}
+label{display:block;margin:.8rem 0 .2rem;font-weight:600}input,select,textarea{width:100%;box-sizing:border-box;font:inherit;padding:.3rem}
+button{font:inherit;padding:.4rem 1rem;margin-top:1rem}.muted{color:#778;font-weight:400;font-size:13px}
+</style></head>
+<body><h1>Browser agent settings</h1>
+<label>Provider <select id="kind"><option value="openai">OpenAI-compatible</option><option value="anthropic">Anthropic</option></select></label>
+<label>Base URL <input id="baseUrl" placeholder="https://api.openai.com/v1"></label>
+<label>Model <input id="model"></label>
+<label>API key <input id="apiKey" type="password" autocomplete="off"><span class="muted">Stored in this browser only. Nothing is sent anywhere except to the provider above.</span></label>
+<label>Extra headers (JSON) <input id="headers" placeholder='{"x-org": "abc"}'></label>
+<label>Lock the key with a passphrase <input id="pass" type="password" autocomplete="new-password"><span class="muted">PBKDF2 + AES-GCM. Leave empty to store the key as is. You enter the passphrase when you run a task.</span></label>
+<label>Mode <select id="mode"><option value="ask">Ask before submit, send or delete</option><option value="auto">Auto</option></select></label>
+<label>Site rules <span class="muted">one per line: example.com=allow | ask | block, *.example.com=block</span><textarea id="rules" rows="5"></textarea></label>
+<button type="button" id="save">Save</button> <span id="status"></span>
+<script src="options.js"></script></body></html>

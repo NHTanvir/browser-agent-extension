@@ -1,0 +1,39 @@
+{
+  "name": "browser-agent-extension",
+  "version": "0.1.0",
+  "description": "Open-source AI browser agent for Chrome and Firefox: side panel, per-site permissions, replayable scripts, no telemetry.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/chrome": "0.3.10",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "happy-dom": "21.0.4",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "browser-agent",
+    "chrome-extension",
+    "firefox-extension",
+    "ai-agent",
+    "manifest-v3",
+    "web-automation"
+  ]
+}
